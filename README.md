@@ -71,7 +71,7 @@ Me chamo Edigleison Alves, tenho 36 anos e sou natural de Fortaleza CE. Concluí
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=EdigleisonA&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=EdigleisonA&show_icons=true&theme=radical" 
   />
 
 <img 
