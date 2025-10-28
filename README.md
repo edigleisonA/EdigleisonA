@@ -1,8 +1,6 @@
 ## Edigleison Alves
 
-**`Desenvolvedora FullStack`**
-
-Me chamo Edigleison Alves, tenho 36 anos e sou natural de Fortaleza CE. Concluí o ensino superir em Análise e Desenvolvimento de Sistemas na Estácio.
+Tenho 36 anos e sou natural de Fortaleza CE. Concluí o ensino superir em Análise e Desenvolvimento de Sistemas na faculdade Estácio.
 
 ---
 
