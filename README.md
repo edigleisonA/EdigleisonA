@@ -1,5 +1,5 @@
 # 🚀 Olá, sou Edigleison Alves!
- Analista de Sistemas | +10 anos em T.I. | Apaixonada por tecnologia | Experiência em Python e Java para descktop, SQL(MySQL, firebird, SqlServer), Implantação e sustentação de sistemas (totvs rm, multvendas, smt System, sisacomsistemas) focado na otimização de processos e automação corporativa.
+ Analista de Sistemas | Apaixonada por tecnologia | Experiência em Python e Java para descktop, SQL(MySQL, firebird, SqlServer), Implantação e sustentação de sistemas (totvs rm, multvendas, smt System, sisacomsistemas) focado na otimização de processos e automação corporativa.
 
 ---
 
